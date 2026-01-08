@@ -76,3 +76,65 @@ Meow have all the details you need to create paw-sitively amazing READMEs with t
 Feel free to reach out with any kitty quirks or questions — happy documenting! 🐱‍💻❤️
 
 ---
+
+# Cyber Cat README 🐾
+
+## 概要 🌟
+
+ようこそ、Cyber Cat Repository「cyber-cat-readme」へ！このプロジェクトは、TypeScriptを使用したウェブアプリケーションのプロジェクトです。「readme-gen」というパッケージ名で、このアプリは次世代のリードミー生成ツールを目指していますにゃ。開発者にとって、使いやすく、インタラクティブな体験を提供することを目的としています。😺
+
+## 機能 ✨
+
+- **リアルタイム開発環境**：`next dev` コマンドを使って、素早くプロジェクトを開発できます。
+- **ビルド機能**：`next build` コマンドでプロジェクトをビルドし、プロダクション環境にデプロイする準備ができます。
+- **サーバー起動**：`next start` を使って、アプリケーションを起動しますにゃ。
+- **コード品質チェック**：`eslint` コマンドを利用して、コードの品質を保ちます。
+- **モダンなデザイン**：`tailwindcss` を使用して美しいUIを実現しています。
+- **インテリジェンスAPI連携**：`@google/generative-ai`や`openai`と連携し、スマートなAI機能を実装しています。
+
+## インストール 🛠️
+
+このプロジェクトをローカル環境でセットアップするには、以下の手順を実行してくださいにゃ：
+
+1. リポジトリをクローンしますにゃ:
+   ```bash
+   git clone https://github.com/yourusername/cyber-cat-readme.git
+   ```
+   
+2. ディレクトリに移動しますにゃ:
+   ```bash
+   cd cyber-cat-readme
+   ```
+
+3. 必要なパッケージをインストールしますにゃ:
+   ```bash
+   npm install
+   ```
+
+## 使い方 🐱‍💻
+
+開発を始めるには、以下のコマンドを使用しますにゃ：
+
+- **開発サーバーを起動**（ホットリロード対応）：
+  ```bash
+  npm run dev
+  ```
+
+- **プロダクションビルド**：
+  ```bash
+  npm run build
+  ```
+
+- **ビルドしたアプリケーションを起動**：
+  ```bash
+  npm run start
+  ```
+
+- **コードのリント**：
+  ```bash
+  npm run lint
+  ```
+
+以上の手順で、あなたもサイバーキャットの世界に飛び込んでみませんか？🐾 皆さんのご参加を心よりお待ちしていますにゃ！🥳
+
+もしご不明な点があれば、ぜひお気軽にお問い合わせくださいね！動物たち全員で待ってるにゃー！🧡
