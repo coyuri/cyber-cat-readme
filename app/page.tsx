@@ -33,7 +33,7 @@ const MODELS = [
   { id: "gpt-4o", name: "GPT-4o", provider: "openai", desc: "Most Intelligent" },
 ];
 
-// 言語リソース
+// 言語リソース (★修正箇所：keyHelpを更新しました)
 const TEXT = {
   ja: {
     title: "Cyber Cat Readme",
@@ -52,7 +52,8 @@ const TEXT = {
     labelKeyGoogle: "Google API Key", 
     labelKeyOpenAI: "OpenAI API Key (ChatGPT)", 
     keyPlaceholder: "キーを貼り付け",
-    keyHelp: "キーはブラウザにのみ保存されます。",
+    // ★ ここを更新しました
+    keyHelp: "APIキーはブラウザのみに保存され、当サービスのサーバーには送信されません。OpenAI / Google API を呼び出す目的のみに使用されます。",
     modeCat: "猫モード (ジョークあり) 😺",
     modePro: "プロモード (真面目) 👔",
     error500: "サーバーが混雑しています。もう一度お試しください。",
@@ -81,7 +82,8 @@ const TEXT = {
     labelKeyGoogle: "Google API Key",
     labelKeyOpenAI: "OpenAI API Key (ChatGPT)",
     keyPlaceholder: "Paste Key here",
-    keyHelp: "Stored securely in your browser.",
+    // ★ Here updated
+    keyHelp: "Your API keys are stored only in your browser and are never sent to our servers. They are used solely to call the OpenAI / Google APIs from your device.",
     modeCat: "Cat Mode (Fun) 😺",
     modePro: "Pro Mode (Serious) 👔",
     error500: "Server is busy. Please try again.",
@@ -363,7 +365,7 @@ export default function Home() {
               <div className="space-y-2">
                 <label className="text-sm font-bold text-green-400 flex items-center gap-2"><Bot className="w-4 h-4"/> {t.labelKeyOpenAI}</label>
                 <input type="password" placeholder="sk-..." className="w-full bg-black border border-slate-700 p-3 rounded-xl text-white focus:outline-none focus:border-green-500 transition-all" value={openaiKey} onChange={(e) => handleSaveKey('openai', e.target.value)}/>
-                <p className="text-xs text-slate-500">{t.keyHelp}</p>
+                <p className="text-xs text-slate-500 leading-relaxed mt-2">{t.keyHelp}</p>
               </div>
               
               <div className="space-y-2">
@@ -378,7 +380,6 @@ export default function Home() {
                 </div>
               </div>
 
-              {/* ★ここを修正しました！下の大きなOKボタン★ */}
               <button onClick={() => setShowSettings(false)} className="w-full bg-cyan-500/20 hover:bg-cyan-500/30 text-cyan-400 font-bold py-3 rounded-xl border border-cyan-500/50 transition-all flex items-center justify-center gap-2">
                 <Check className="w-5 h-5" /> OK
               </button>
